@@ -1,0 +1,1928 @@
+{
+  "generatedAt": "2026-12-14T10:25:04.101Z",
+  "totalAssets": 240,
+  "readyCount": 230,
+  "missingCount": 10,
+  "entries": [
+    {
+      "id": "question_wonder_1",
+      "category": "question",
+      "text": "Look at the number train: 2, 4, 6, 8, ? Each hop adds 2! What number comes next?",
+      "fileName": "question_wonder_1.mp3",
+      "filePath": "/assets/audio/questions/question_wonder_1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_wonder_2",
+      "category": "question",
+      "text": "Byte counts candies in jars by 5s: 5, 10, 15, ?, 25. Which number belongs in the empty jar?",
+      "fileName": "question_wonder_2.mp3",
+      "filePath": "/assets/audio/questions/question_wonder_2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_wonder_3",
+      "category": "question",
+      "text": "Byte is thinking of a secret number from 1 to 10. Clue: It is bigger than 7, and it is an even number! Can you find it?",
+      "fileName": "question_wonder_3.mp3",
+      "filePath": "/assets/audio/questions/question_wonder_3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_wonder_4",
+      "category": "question",
+      "text": "Look at these four cards: Puppy, Kitty, Bunny, and Toy Car. Which one is different from the rest?",
+      "fileName": "question_wonder_4.mp3",
+      "filePath": "/assets/audio/questions/question_wonder_4.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_wonder_5",
+      "category": "question",
+      "text": "My secret number is bigger than 5, smaller than 9, and it is an odd number. What could it be?",
+      "fileName": "question_wonder_5.mp3",
+      "filePath": "/assets/audio/questions/question_wonder_5.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w01_q1",
+      "category": "question",
+      "text": "What number comes next? 2, 4, 6, 8, ?",
+      "fileName": "question_w01_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w01_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w01_q2",
+      "category": "question",
+      "text": "What number comes next? 5, 10, 15, 20, ?",
+      "fileName": "question_w01_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w01_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w01_q3",
+      "category": "question",
+      "text": "Find the next number in the garden: 10, 20, 30, 40, ?",
+      "fileName": "question_w01_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w01_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w02_q1",
+      "category": "question",
+      "text": "Which number is missing? 3, 6, 9, ?, 15",
+      "fileName": "question_w02_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w02_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w02_q2",
+      "category": "question",
+      "text": "Which one is different? Apple, Banana, Grapes, Soccer Ball",
+      "fileName": "question_w02_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w02_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w02_q3",
+      "category": "question",
+      "text": "Which number is different? 2, 4, 7, 8",
+      "fileName": "question_w02_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w02_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w03_q1",
+      "category": "question",
+      "text": "My secret number is bigger than 4 and smaller than 6. What is it?",
+      "fileName": "question_w03_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w03_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w03_q2",
+      "category": "question",
+      "text": "Put these numbers in order from smallest to largest: 9, 2, 14, 5",
+      "fileName": "question_w03_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w03_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w03_q3",
+      "category": "question",
+      "text": "My number is bigger than 7 and smaller than 10. It is even. What is it?",
+      "fileName": "question_w03_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w03_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w04_q1",
+      "category": "question",
+      "text": "Clue 1: Bigger than 3. Clue 2: Smaller than 7. Clue 3: It is even and not 4. What is it?",
+      "fileName": "question_w04_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w04_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w04_q2",
+      "category": "question",
+      "text": "Clue 1: Smaller than 5. Clue 2: Bigger than 1. Clue 3: It is an odd number. What is it?",
+      "fileName": "question_w04_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w04_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w04_q3",
+      "category": "question",
+      "text": "Line up these candy counts from smallest to largest: 18, 4, 11, 7",
+      "fileName": "question_w04_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w04_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w05_q1",
+      "category": "question",
+      "text": "A variable is like a small box that stores information. What number is inside secret_number?",
+      "fileName": "question_w05_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w05_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w05_q2",
+      "category": "question",
+      "text": "Byte wants to run a guessing game. Which step must happen first?",
+      "fileName": "question_w05_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w05_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w05_q3",
+      "category": "question",
+      "text": "Look at the code. What number will Byte remember in the candies box?",
+      "fileName": "question_w05_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w05_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w06_q1",
+      "category": "question",
+      "text": "If secret_number is 6 and guess is 9, what will Python print?",
+      "fileName": "question_w06_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w06_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w06_q2",
+      "category": "question",
+      "text": "Here secret_number is 8 and guess is 3. What does Python print?",
+      "fileName": "question_w06_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w06_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w06_q3",
+      "category": "question",
+      "text": "Now secret_number is 5 and guess is 5. What does Python print?",
+      "fileName": "question_w06_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w06_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w07_q1",
+      "category": "question",
+      "text": "What does random.randint(1, 10) do?",
+      "fileName": "question_w07_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w07_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w07_q2",
+      "category": "question",
+      "text": "What does input(\"Guess a number: \") let the player do?",
+      "fileName": "question_w07_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w07_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w08_q1",
+      "category": "question",
+      "text": "!= means not equal. What does this while loop do?",
+      "fileName": "question_w08_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w08_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w08_q2",
+      "category": "question",
+      "text": "The secret number is 4, and you guessed 8. What clue should Byte give?",
+      "fileName": "question_w08_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w08_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w08_q3",
+      "category": "question",
+      "text": "The secret number is 7, and you guessed 2. What clue should Byte give?",
+      "fileName": "question_w08_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w08_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w09_q1",
+      "category": "question",
+      "text": "When does line 4 print \"Amazing! You found the number!\"?",
+      "fileName": "question_w09_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w09_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w09_q2",
+      "category": "question",
+      "text": "Why must we ask for a new guess inside the while loop?",
+      "fileName": "question_w09_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w09_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w10_q1",
+      "category": "question",
+      "text": "Pattern Boss: What number completes 4, 8, 12, ?, 20?",
+      "fileName": "question_w10_q1.mp3",
+      "filePath": "/assets/audio/questions/question_w10_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w10_q2",
+      "category": "question",
+      "text": "Boss Code Trace: Both secret_number and guess are 5. What prints?",
+      "fileName": "question_w10_q2.mp3",
+      "filePath": "/assets/audio/questions/question_w10_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_w10_q3",
+      "category": "question",
+      "text": "Final Boss Clue: Bigger than 6, smaller than 10, and even. What number is it?",
+      "fileName": "question_w10_q3.mp3",
+      "filePath": "/assets/audio/questions/question_w10_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_reflect_r1",
+      "category": "question",
+      "text": "What is logical thinking?",
+      "fileName": "question_reflect_r1.mp3",
+      "filePath": "/assets/audio/questions/question_reflect_r1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_reflect_r2",
+      "category": "question",
+      "text": "What does an IF statement do in Python?",
+      "fileName": "question_reflect_r2.mp3",
+      "filePath": "/assets/audio/questions/question_reflect_r2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_reflect_r3",
+      "category": "question",
+      "text": "What does a WHILE loop do?",
+      "fileName": "question_reflect_r3.mp3",
+      "filePath": "/assets/audio/questions/question_reflect_r3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_reflect_r4",
+      "category": "question",
+      "text": "What is a variable like secret_number = 7?",
+      "fileName": "question_reflect_r4.mp3",
+      "filePath": "/assets/audio/questions/question_reflect_r4.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_reflect_r5",
+      "category": "question",
+      "text": "How does the computer check your guess?",
+      "fileName": "question_reflect_r5.mp3",
+      "filePath": "/assets/audio/questions/question_reflect_r5.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "question_reflect_code",
+      "category": "question",
+      "text": "Look at this Python code! If secret_number is 6 and guess is 4, what will Byte print?",
+      "fileName": "question_reflect_code.mp3",
+      "filePath": "/assets/audio/questions/question_reflect_code.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w01_q1",
+      "category": "answer",
+      "text": "Ten! Great job!",
+      "fileName": "ans_w01_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w01_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w01_q2",
+      "category": "answer",
+      "text": "Twenty-five! Awesome work!",
+      "fileName": "ans_w01_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w01_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w01_q3",
+      "category": "answer",
+      "text": "Fifty! You got it!",
+      "fileName": "ans_w01_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w01_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w02_q1",
+      "category": "answer",
+      "text": "Twelve! Super detective work!",
+      "fileName": "ans_w02_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w02_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w02_q2",
+      "category": "answer",
+      "text": "Soccer Ball! Great eyes!",
+      "fileName": "ans_w02_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w02_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w02_q3",
+      "category": "answer",
+      "text": "Seven! Nice pattern spotting!",
+      "fileName": "ans_w02_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w02_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w03_q1",
+      "category": "answer",
+      "text": "Five! You solved the clue!",
+      "fileName": "ans_w03_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w03_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w03_q2",
+      "category": "answer",
+      "text": "2, 5, 9, 14! Perfectly ordered!",
+      "fileName": "ans_w03_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w03_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w03_q3",
+      "category": "answer",
+      "text": "Eight! Awesome detective work!",
+      "fileName": "ans_w03_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w03_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w04_q1",
+      "category": "answer",
+      "text": "Six! You cracked all three clues!",
+      "fileName": "ans_w04_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w04_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w04_q2",
+      "category": "answer",
+      "text": "Three! Great logic!",
+      "fileName": "ans_w04_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w04_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w04_q3",
+      "category": "answer",
+      "text": "4, 7, 11, 18! Neat and tidy!",
+      "fileName": "ans_w04_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w04_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w05_q1",
+      "category": "answer",
+      "text": "Seven! That is inside the variable box!",
+      "fileName": "ans_w05_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w05_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w05_q2",
+      "category": "answer",
+      "text": "Pick a secret number! Smart thinking!",
+      "fileName": "ans_w05_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w05_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w05_q3",
+      "category": "answer",
+      "text": "Nine! Variable mastered!",
+      "fileName": "ans_w05_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w05_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w06_q1",
+      "category": "answer",
+      "text": "Too high! Because 9 is bigger than 6!",
+      "fileName": "ans_w06_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w06_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w06_q2",
+      "category": "answer",
+      "text": "Try again! Because 3 does not equal 8!",
+      "fileName": "ans_w06_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w06_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w06_q3",
+      "category": "answer",
+      "text": "You got it! Both numbers match!",
+      "fileName": "ans_w06_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w06_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w07_q1",
+      "category": "answer",
+      "text": "It picks a surprise number from 1 to 10!",
+      "fileName": "ans_w07_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w07_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w07_q2",
+      "category": "answer",
+      "text": "Type in a number! Great job!",
+      "fileName": "ans_w07_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w07_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w08_q1",
+      "category": "answer",
+      "text": "It keeps asking while your guess is wrong!",
+      "fileName": "ans_w08_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w08_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w08_q2",
+      "category": "answer",
+      "text": "Too high! Try a smaller number.",
+      "fileName": "ans_w08_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w08_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w08_q3",
+      "category": "answer",
+      "text": "Too low! Try a bigger number.",
+      "fileName": "ans_w08_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w08_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w09_q1",
+      "category": "answer",
+      "text": "Right after guess equals secret_number!",
+      "fileName": "ans_w09_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w09_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w09_q2",
+      "category": "answer",
+      "text": "So the player can update guess and win!",
+      "fileName": "ans_w09_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w09_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w10_q1",
+      "category": "answer",
+      "text": "Sixteen! Boss hit!",
+      "fileName": "ans_w10_q1.mp3",
+      "filePath": "/assets/audio/answers/ans_w10_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w10_q2",
+      "category": "answer",
+      "text": "Amazing! You found the number! Boss hit!",
+      "fileName": "ans_w10_q2.mp3",
+      "filePath": "/assets/audio/answers/ans_w10_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_w10_q3",
+      "category": "answer",
+      "text": "Eight! Boss conquered!",
+      "fileName": "ans_w10_q3.mp3",
+      "filePath": "/assets/audio/answers/ans_w10_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_generic_correct",
+      "category": "answer",
+      "text": "That is right! Awesome job!",
+      "fileName": "ans_generic_correct.mp3",
+      "filePath": "/assets/audio/answers/ans_generic_correct.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "ans_generic_wrong",
+      "category": "answer",
+      "text": "Not quite! Let us check the clue together.",
+      "fileName": "ans_generic_wrong.mp3",
+      "filePath": "/assets/audio/answers/ans_generic_wrong.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_wonder_1",
+      "category": "explanation",
+      "text": "Great job! 8 + 2 = 10. You spotted the +2 pattern!",
+      "fileName": "exp_wonder_1.mp3",
+      "filePath": "/assets/audio/explanations/exp_wonder_1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_wonder_2",
+      "category": "explanation",
+      "text": "Sweet! 15 + 5 = 20. Counting by 5s makes patterns easy!",
+      "fileName": "exp_wonder_2.mp3",
+      "filePath": "/assets/audio/explanations/exp_wonder_2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_wonder_3",
+      "category": "explanation",
+      "text": "Aha! Out of 6, 8, and 9, only 8 is bigger than 7 and even!",
+      "fileName": "exp_wonder_3.mp3",
+      "filePath": "/assets/audio/explanations/exp_wonder_3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_wonder_4",
+      "category": "explanation",
+      "text": "Nice eyes! Puppy, Kitty, and Bunny are animals, while the Toy Car is a vehicle!",
+      "fileName": "exp_wonder_4.mp3",
+      "filePath": "/assets/audio/explanations/exp_wonder_4.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_wonder_5",
+      "category": "explanation",
+      "text": "Super detective! Between 5 and 9 are 6, 7, and 8 — and 7 is the odd one!",
+      "fileName": "exp_wonder_5.mp3",
+      "filePath": "/assets/audio/explanations/exp_wonder_5.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w01_q1",
+      "category": "explanation",
+      "text": "We add two each time. Two, four, six, eight, and ten!",
+      "fileName": "exp_w01_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w01_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w01_q2",
+      "category": "explanation",
+      "text": "We count by fives: 5, 10, 15, 20, and 25!",
+      "fileName": "exp_w01_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w01_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w01_q3",
+      "category": "explanation",
+      "text": "Each jump adds 10, so 40 plus 10 equals 50!",
+      "fileName": "exp_w01_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w01_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w02_q1",
+      "category": "explanation",
+      "text": "The pattern adds 3 each time, so 9 plus 3 is 12!",
+      "fileName": "exp_w02_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w02_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w02_q2",
+      "category": "explanation",
+      "text": "Apple, Banana, and Grapes are fruits. A Soccer Ball is a toy!",
+      "fileName": "exp_w02_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w02_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w02_q3",
+      "category": "explanation",
+      "text": "2, 4, and 8 are even numbers. 7 is an odd number!",
+      "fileName": "exp_w02_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w02_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w03_q1",
+      "category": "explanation",
+      "text": "The only whole number between 4 and 6 is 5!",
+      "fileName": "exp_w03_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w03_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w03_q2",
+      "category": "explanation",
+      "text": "Starting with the smallest number 2 and going up gives 2, 5, 9, 14!",
+      "fileName": "exp_w03_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w03_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w03_q3",
+      "category": "explanation",
+      "text": "Between 7 and 10 are 8 and 9. Only 8 is an even number!",
+      "fileName": "exp_w03_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w03_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w04_q1",
+      "category": "explanation",
+      "text": "Numbers between 3 and 7 are 4, 5, and 6. Even and not 4 leaves 6!",
+      "fileName": "exp_w04_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w04_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w04_q2",
+      "category": "explanation",
+      "text": "Between 1 and 5 are 2, 3, and 4. Only 3 is an odd number!",
+      "fileName": "exp_w04_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w04_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w04_q3",
+      "category": "explanation",
+      "text": "Smallest to largest puts 4 first, then 7, then 11, and 18 last!",
+      "fileName": "exp_w04_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w04_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w05_q1",
+      "category": "explanation",
+      "text": "secret_number = 7 stores the number 7 inside the variable box!",
+      "fileName": "exp_w05_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w05_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w05_q2",
+      "category": "explanation",
+      "text": "The computer must pick a secret number first before anyone can guess it!",
+      "fileName": "exp_w05_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w05_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w05_q3",
+      "category": "explanation",
+      "text": "candies = 9 puts 9 inside the candies variable box!",
+      "fileName": "exp_w05_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w05_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w06_q1",
+      "category": "explanation",
+      "text": "Since 9 is greater than 6, the IF rule is true and Python prints \"Too high!\"",
+      "fileName": "exp_w06_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w06_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w06_q2",
+      "category": "explanation",
+      "text": "3 is not equal to 8, so the ELSE part runs and prints \"Try again!\"",
+      "fileName": "exp_w06_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w06_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w06_q3",
+      "category": "explanation",
+      "text": "Since 5 equals 5, the IF condition is true and Python prints \"You got it!\"",
+      "fileName": "exp_w06_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w06_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w07_q1",
+      "category": "explanation",
+      "text": "random.randint(1, 10) lets the computer choose a surprise whole number between 1 and 10!",
+      "fileName": "exp_w07_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w07_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w07_q2",
+      "category": "explanation",
+      "text": "input() asks the player to type a guess, and int() turns it into a whole number!",
+      "fileName": "exp_w07_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w07_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w08_q1",
+      "category": "explanation",
+      "text": "While guess is not equal to secret_number, the loop repeats and lets you try again!",
+      "fileName": "exp_w08_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w08_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w08_q2",
+      "category": "explanation",
+      "text": "8 is bigger than 4, so Byte says \"Too high! Try a smaller number.\"!",
+      "fileName": "exp_w08_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w08_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w08_q3",
+      "category": "explanation",
+      "text": "2 is smaller than 7, so Byte says \"Too low! Try a bigger number.\"!",
+      "fileName": "exp_w08_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w08_q3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w09_q1",
+      "category": "explanation",
+      "text": "The while loop ends when guess matches secret_number, and then line 4 celebrates!",
+      "fileName": "exp_w09_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w09_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w09_q2",
+      "category": "explanation",
+      "text": "Updating guess inside the loop gives the player a new chance so the loop can finish!",
+      "fileName": "exp_w09_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w09_q2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w10_q1",
+      "category": "explanation",
+      "text": "Each step adds 4, so 12 plus 4 equals 16!",
+      "fileName": "exp_w10_q1.mp3",
+      "filePath": "/assets/audio/explanations/exp_w10_q1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "exp_w10_q2",
+      "category": "explanation",
+      "text": "Because 5 equals 5, the IF condition is true and prints the winning message!",
+      "fileName": "exp_w10_q2.mp3",
+      "filePath": "/assets/audio/explanations/exp_w10_q2.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "exp_w10_q3",
+      "category": "explanation",
+      "text": "Between 6 and 10 are 7, 8, and 9. Only 8 is even!",
+      "fileName": "exp_w10_q3.mp3",
+      "filePath": "/assets/audio/explanations/exp_w10_q3.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "exp_reflect_code",
+      "category": "explanation",
+      "text": "Because 4 is less than 6 (guess < secret_number), Byte prints \"Too low! Try a bigger number.\"!",
+      "fileName": "exp_reflect_code.mp3",
+      "filePath": "/assets/audio/explanations/exp_reflect_code.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_variable",
+      "category": "python",
+      "text": "A variable is like a small box that stores information. For example, secret number equals 7 helps the computer remember 7.",
+      "fileName": "python_variable.mp3",
+      "filePath": "/assets/audio/python/python_variable.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_input",
+      "category": "python",
+      "text": "Input lets the player enter a number. Python asks a question and saves the number you type.",
+      "fileName": "python_input.mp3",
+      "filePath": "/assets/audio/python/python_input.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_if",
+      "category": "python",
+      "text": "An if statement checks a rule and runs its steps only when the rule is true.",
+      "fileName": "python_if.mp3",
+      "filePath": "/assets/audio/python/python_if.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_else",
+      "category": "python",
+      "text": "Else runs when the if rule is false, so the computer always knows what to do next.",
+      "fileName": "python_else.mp3",
+      "filePath": "/assets/audio/python/python_else.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_while",
+      "category": "python",
+      "text": "A while loop helps the computer repeat something again and again until the goal is reached.",
+      "fileName": "python_while.mp3",
+      "filePath": "/assets/audio/python/python_while.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_random",
+      "category": "python",
+      "text": "Random dot randint 1 to 10 lets the computer pick a surprise secret number for the game.",
+      "fileName": "python_random.mp3",
+      "filePath": "/assets/audio/python/python_random.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "python_guessing_game",
+      "category": "python",
+      "text": "First Python picks a secret number. Then a while loop asks for your guess and uses if and else to say too high, too low, or amazing!",
+      "fileName": "python_guessing_game.mp3",
+      "filePath": "/assets/audio/python/python_guessing_game.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "wonder_correct",
+      "category": "correct",
+      "text": "Awesome detective work! You cracked the clue!",
+      "fileName": "wonder_correct.mp3",
+      "filePath": "/assets/audio/feedback/correct/wonder_correct.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "wonder_wrong",
+      "category": "incorrect",
+      "text": "Good try! Look closely at the clue and try another choice.",
+      "fileName": "wonder_wrong.mp3",
+      "filePath": "/assets/audio/feedback/incorrect/wonder_wrong.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_correct",
+      "category": "correct",
+      "text": "Amazing! Great detective thinking!",
+      "fileName": "practice_correct.mp3",
+      "filePath": "/assets/audio/feedback/correct/practice_correct.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_boss_hit",
+      "category": "correct",
+      "text": "Super hit! You solved the Boss clue!",
+      "fileName": "practice_boss_hit.mp3",
+      "filePath": "/assets/audio/feedback/correct/practice_boss_hit.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_wrong",
+      "category": "incorrect",
+      "text": "Good try! Let us check the explanation and keep going!",
+      "fileName": "practice_wrong.mp3",
+      "filePath": "/assets/audio/feedback/incorrect/practice_wrong.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_timeout",
+      "category": "incorrect",
+      "text": "Time's up! Good try — check the clue below.",
+      "fileName": "practice_timeout.mp3",
+      "filePath": "/assets/audio/feedback/incorrect/practice_timeout.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_out_of_hearts",
+      "category": "incorrect",
+      "text": "Good try! Take a breath, check your clues, and play this world again!",
+      "fileName": "practice_out_of_hearts.mp3",
+      "filePath": "/assets/audio/feedback/incorrect/practice_out_of_hearts.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_try_again",
+      "category": "incorrect",
+      "text": "Good try! Let us try again!",
+      "fileName": "practice_try_again.mp3",
+      "filePath": "/assets/audio/feedback/incorrect/practice_try_again.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_partial_start",
+      "category": "partial",
+      "text": "Good start! Keep going!",
+      "fileName": "practice_partial_start.mp3",
+      "filePath": "/assets/audio/feedback/partial/practice_partial_start.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_partial_closer",
+      "category": "partial",
+      "text": "You are getting closer!",
+      "fileName": "practice_partial_closer.mp3",
+      "filePath": "/assets/audio/feedback/partial/practice_partial_closer.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_streak_3",
+      "category": "encouragement",
+      "text": "Three in a row! Super detective streak!",
+      "fileName": "practice_streak_3.mp3",
+      "filePath": "/assets/audio/feedback/encouragement/practice_streak_3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "practice_streak_5",
+      "category": "encouragement",
+      "text": "Five in a row! You think just like a programmer!",
+      "fileName": "practice_streak_5.mp3",
+      "filePath": "/assets/audio/feedback/encouragement/practice_streak_5.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "achievement_xp_milestone",
+      "category": "achievement",
+      "text": "XP milestone reached! Keep going, Detective!",
+      "fileName": "achievement_xp_milestone.mp3",
+      "filePath": "/assets/audio/feedback/achievement/achievement_xp_milestone.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "achievement_boss_victory",
+      "category": "achievement",
+      "text": "Boss Challenge conquered! Master Logic Detective badge unlocked!",
+      "fileName": "achievement_boss_victory.mp3",
+      "filePath": "/assets/audio/feedback/achievement/achievement_boss_victory.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "completion_world_completed",
+      "category": "completion",
+      "text": "World cleared! Next world unlocked!",
+      "fileName": "completion_world_completed.mp3",
+      "filePath": "/assets/audio/feedback/completion/completion_world_completed.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "completion_station_done",
+      "category": "completion",
+      "text": "Station complete! Byte is proud of you!",
+      "fileName": "completion_station_done.mp3",
+      "filePath": "/assets/audio/feedback/completion/completion_station_done.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "completion_star_earned",
+      "category": "completion",
+      "text": "You earned another star! Great work, Detective!",
+      "fileName": "completion_star_earned.mp3",
+      "filePath": "/assets/audio/feedback/completion/completion_star_earned.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "reflect_recap_correct",
+      "category": "correct",
+      "text": "Spot on! You remember how logic and Python work!",
+      "fileName": "reflect_recap_correct.mp3",
+      "filePath": "/assets/audio/feedback/correct/reflect_recap_correct.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "reflect_recap_wrong",
+      "category": "incorrect",
+      "text": "Good try! Peek at \"Important Things We Learned\" and try again!",
+      "fileName": "reflect_recap_wrong.mp3",
+      "filePath": "/assets/audio/feedback/incorrect/reflect_recap_wrong.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "reflect_done",
+      "category": "completion",
+      "text": "Congratulations, Detective! You can now think like a programmer!",
+      "fileName": "reflect_done.mp3",
+      "filePath": "/assets/audio/feedback/completion/reflect_done.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim1a_complete",
+      "category": "correct",
+      "text": "Pattern Master! You solved all 3 number patterns!",
+      "fileName": "sim1a_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim1a_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim1b_complete",
+      "category": "correct",
+      "text": "Clue Master! You used clues to find every secret number!",
+      "fileName": "sim1b_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim1b_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim1c_complete",
+      "category": "correct",
+      "text": "Order Master! Every number is lined up from smallest to largest!",
+      "fileName": "sim1c_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim1c_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim2a_complete",
+      "category": "correct",
+      "text": "Step-by-Step Pro! Byte followed your instructions in the exact right order!",
+      "fileName": "sim2a_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim2a_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim2b_complete",
+      "category": "correct",
+      "text": "Decision Maker! You mastered how if and else choose what to do!",
+      "fileName": "sim2b_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim2b_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim2c_complete",
+      "category": "correct",
+      "text": "Loop Hero! You saw how a while loop repeats until the goal is reached!",
+      "fileName": "sim2c_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim2c_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim3a_complete",
+      "category": "correct",
+      "text": "Variable Wizard! You stored a secret number and rolled a random surprise!",
+      "fileName": "sim3a_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim3a_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim3b_complete",
+      "category": "correct",
+      "text": "Guess Checker! You watched Python check Too High, Too Low, and Correct!",
+      "fileName": "sim3b_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim3b_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "sim3c_complete",
+      "category": "correct",
+      "text": "Game Builder! You built the complete Python Number Guessing Game!",
+      "fileName": "sim3c_complete.mp3",
+      "filePath": "/assets/audio/feedback/simulation/sim3c_complete.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_wonder_1",
+      "category": "hint",
+      "text": "Count up by 2 from 8: 8, 9, ... what is next?",
+      "fileName": "hint_wonder_1.mp3",
+      "filePath": "/assets/audio/hints/wonder/hint_wonder_1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_wonder_2",
+      "category": "hint",
+      "text": "Add 5 to 15! What number sits right between 15 and 25?",
+      "fileName": "hint_wonder_2.mp3",
+      "filePath": "/assets/audio/hints/wonder/hint_wonder_2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_wonder_3",
+      "category": "hint",
+      "text": "Numbers bigger than 7 (up to 10) are 8, 9, and 10. Look for the one right after 7 that can be split into 2 equal groups — or wait: 8 and 10 are both even, let us check the choices!",
+      "fileName": "hint_wonder_3.mp3",
+      "filePath": "/assets/audio/hints/wonder/hint_wonder_3.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_wonder_4",
+      "category": "hint",
+      "text": "Three of them are cute animals. Which one has wheels instead?",
+      "fileName": "hint_wonder_4.mp3",
+      "filePath": "/assets/audio/hints/wonder/hint_wonder_4.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_wonder_5",
+      "category": "hint",
+      "text": "Numbers between 5 and 9 are 6, 7, and 8. Which one is an odd number?",
+      "fileName": "hint_wonder_5.mp3",
+      "filePath": "/assets/audio/hints/wonder/hint_wonder_5.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_1a",
+      "category": "hint",
+      "text": "Check how much each jump adds or takes away from one number to the next.",
+      "fileName": "hint_sim_1a.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_1a.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_1b",
+      "category": "hint",
+      "text": "Read every clue carefully. Cross out numbers that do not match, then pick the last one left!",
+      "fileName": "hint_sim_1b.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_1b.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_1c",
+      "category": "hint",
+      "text": "Always look for the smallest number left in the pile and tap it next.",
+      "fileName": "hint_sim_1c.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_1c.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_2a",
+      "category": "hint",
+      "text": "First Byte needs a secret number, then ask the player, then check the guess, and finally celebrate!",
+      "fileName": "hint_sim_2a.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_2a.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_2b",
+      "category": "hint",
+      "text": "Try one number bigger than 5 (like 8) and one number 5 or smaller (like 3)!",
+      "fileName": "hint_sim_2b.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_2b.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_2c",
+      "category": "hint",
+      "text": "Watch steps go 0 → 1 → 2 → 3 → 4 → 5. Once steps reaches 5, the while loop stops!",
+      "fileName": "hint_sim_2c.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_2c.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_3a",
+      "category": "hint",
+      "text": "Tap \"Put 7 in Box\", then tap \"Roll Surprise Number\" to see random.randint(1, 10) work!",
+      "fileName": "hint_sim_3a.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_3a.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_3b",
+      "category": "hint",
+      "text": "If Byte says \"Too high!\", pick a smaller number. If Byte says \"Too low!\", pick a bigger number!",
+      "fileName": "hint_sim_3b.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_3b.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_sim_3c",
+      "category": "hint",
+      "text": "Order: 1) Pick random secret number → 2) Get first guess → 3) Loop while guess != secret_number → 4) Print win message!",
+      "fileName": "hint_sim_3c.mp3",
+      "filePath": "/assets/audio/hints/simulation/hint_sim_3c.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w01_q1_l1",
+      "category": "hint",
+      "text": "Look at how much each jump adds.",
+      "fileName": "hint_w01_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w01_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w01_q1_l2",
+      "category": "hint",
+      "text": "Add 2 to 8!",
+      "fileName": "hint_w01_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w01_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w01_q2_l1",
+      "category": "hint",
+      "text": "Count by 5s from 5 to 20.",
+      "fileName": "hint_w01_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w01_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w01_q2_l2",
+      "category": "hint",
+      "text": "Add 5 to 20!",
+      "fileName": "hint_w01_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w01_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w01_q3_l1",
+      "category": "hint",
+      "text": "Check the jump from 10 to 20.",
+      "fileName": "hint_w01_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w01_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w01_q3_l2",
+      "category": "hint",
+      "text": "Add 10 to 40!",
+      "fileName": "hint_w01_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w01_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w02_q1_l1",
+      "category": "hint",
+      "text": "Look at 3 and 6. How much did it grow?",
+      "fileName": "hint_w02_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w02_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w02_q1_l2",
+      "category": "hint",
+      "text": "Add 3 to 9!",
+      "fileName": "hint_w02_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w02_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w02_q2_l1",
+      "category": "hint",
+      "text": "Three of these are snacks you can eat.",
+      "fileName": "hint_w02_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w02_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w02_q2_l2",
+      "category": "hint",
+      "text": "Find the one item that is a toy!",
+      "fileName": "hint_w02_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w02_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w02_q3_l1",
+      "category": "hint",
+      "text": "Three of these can be split into two equal teams.",
+      "fileName": "hint_w02_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w02_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w02_q3_l2",
+      "category": "hint",
+      "text": "Look for the odd number!",
+      "fileName": "hint_w02_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w02_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w03_q1_l1",
+      "category": "hint",
+      "text": "Count from 4 to 6.",
+      "fileName": "hint_w03_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w03_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w03_q1_l2",
+      "category": "hint",
+      "text": "Which number sits right in the middle?",
+      "fileName": "hint_w03_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w03_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w03_q2_l1",
+      "category": "hint",
+      "text": "Start with the smallest number, 2.",
+      "fileName": "hint_w03_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w03_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w03_q2_l2",
+      "category": "hint",
+      "text": "End with the biggest number, 14!",
+      "fileName": "hint_w03_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w03_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w03_q3_l1",
+      "category": "hint",
+      "text": "Look at 8 and 9.",
+      "fileName": "hint_w03_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w03_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w03_q3_l2",
+      "category": "hint",
+      "text": "Pick the even number!",
+      "fileName": "hint_w03_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w03_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w04_q1_l1",
+      "category": "hint",
+      "text": "List the numbers between 3 and 7.",
+      "fileName": "hint_w04_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w04_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w04_q1_l2",
+      "category": "hint",
+      "text": "Keep the even one that is not 4!",
+      "fileName": "hint_w04_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w04_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w04_q2_l1",
+      "category": "hint",
+      "text": "Look at 2, 3, and 4.",
+      "fileName": "hint_w04_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w04_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w04_q2_l2",
+      "category": "hint",
+      "text": "Which one is odd?",
+      "fileName": "hint_w04_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w04_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w04_q3_l1",
+      "category": "hint",
+      "text": "Find the smallest number first.",
+      "fileName": "hint_w04_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w04_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w04_q3_l2",
+      "category": "hint",
+      "text": "Check that each number gets bigger!",
+      "fileName": "hint_w04_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w04_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w05_q1_l1",
+      "category": "hint",
+      "text": "Look at the number on the right of the equals sign.",
+      "fileName": "hint_w05_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w05_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w05_q1_l2",
+      "category": "hint",
+      "text": "secret_number holds 7!",
+      "fileName": "hint_w05_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w05_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w05_q2_l1",
+      "category": "hint",
+      "text": "Think about what starts the game.",
+      "fileName": "hint_w05_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w05_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w05_q2_l2",
+      "category": "hint",
+      "text": "You cannot guess a secret before it exists!",
+      "fileName": "hint_w05_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w05_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w05_q3_l1",
+      "category": "hint",
+      "text": "Look at candies = 9.",
+      "fileName": "hint_w05_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w05_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w05_q3_l2",
+      "category": "hint",
+      "text": "Type the number stored in candies!",
+      "fileName": "hint_w05_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w05_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w06_q1_l1",
+      "category": "hint",
+      "text": "Compare 9 and 6.",
+      "fileName": "hint_w06_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w06_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w06_q1_l2",
+      "category": "hint",
+      "text": "Is 9 bigger than 6?",
+      "fileName": "hint_w06_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w06_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w06_q2_l1",
+      "category": "hint",
+      "text": "Check if 3 equals 8.",
+      "fileName": "hint_w06_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w06_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w06_q2_l2",
+      "category": "hint",
+      "text": "When IF is false, ELSE runs!",
+      "fileName": "hint_w06_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w06_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w06_q3_l1",
+      "category": "hint",
+      "text": "Check if guess equals secret_number.",
+      "fileName": "hint_w06_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w06_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w06_q3_l2",
+      "category": "hint",
+      "text": "5 == 5 is true!",
+      "fileName": "hint_w06_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w06_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w07_q1_l1",
+      "category": "hint",
+      "text": "Look at the word random and the numbers 1 and 10.",
+      "fileName": "hint_w07_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w07_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w07_q1_l2",
+      "category": "hint",
+      "text": "It picks a surprise number from 1 to 10!",
+      "fileName": "hint_w07_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w07_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w07_q2_l1",
+      "category": "hint",
+      "text": "Look at the prompt inside input().",
+      "fileName": "hint_w07_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w07_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w07_q2_l2",
+      "category": "hint",
+      "text": "Input brings the player’s number into the program!",
+      "fileName": "hint_w07_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w07_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w08_q1_l1",
+      "category": "hint",
+      "text": "while means keep repeating as long as...",
+      "fileName": "hint_w08_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w08_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w08_q1_l2",
+      "category": "hint",
+      "text": "guess != secret_number means your guess is not right yet!",
+      "fileName": "hint_w08_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w08_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w08_q2_l1",
+      "category": "hint",
+      "text": "Compare 8 and 4.",
+      "fileName": "hint_w08_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w08_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w08_q2_l2",
+      "category": "hint",
+      "text": "Is 8 bigger or smaller than 4?",
+      "fileName": "hint_w08_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w08_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w08_q3_l1",
+      "category": "hint",
+      "text": "Compare 2 and 7.",
+      "fileName": "hint_w08_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w08_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w08_q3_l2",
+      "category": "hint",
+      "text": "2 is smaller than 7, so go bigger!",
+      "fileName": "hint_w08_q3_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w08_q3_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w09_q1_l1",
+      "category": "hint",
+      "text": "Think about when the while loop stops.",
+      "fileName": "hint_w09_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w09_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w09_q1_l2",
+      "category": "hint",
+      "text": "Line 4 runs after the loop finishes!",
+      "fileName": "hint_w09_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w09_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w09_q2_l1",
+      "category": "hint",
+      "text": "What would happen if guess never changed?",
+      "fileName": "hint_w09_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w09_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w09_q2_l2",
+      "category": "hint",
+      "text": "Changing guess lets you reach the secret number!",
+      "fileName": "hint_w09_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w09_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w10_q1_l1",
+      "category": "hint",
+      "text": "Count the jump from 4 to 8.",
+      "fileName": "hint_w10_q1_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w10_q1_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w10_q1_l2",
+      "category": "hint",
+      "text": "Add 4 to 12!",
+      "fileName": "hint_w10_q1_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w10_q1_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w10_q2_l1",
+      "category": "hint",
+      "text": "Check if 5 == 5 is true.",
+      "fileName": "hint_w10_q2_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w10_q2_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w10_q2_l2",
+      "category": "hint",
+      "text": "The winning print runs when they match!",
+      "fileName": "hint_w10_q2_l2.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w10_q2_l2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_w10_q3_l1",
+      "category": "hint",
+      "text": "List the numbers between 6 and 10.",
+      "fileName": "hint_w10_q3_l1.mp3",
+      "filePath": "/assets/audio/hints/practice/hint_w10_q3_l1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_reflect_1",
+      "category": "hint",
+      "text": "A variable is like a labeled box that holds a number, such as secret_number = 7.",
+      "fileName": "hint_reflect_1.mp3",
+      "filePath": "/assets/audio/hints/reflect/hint_reflect_1.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "hint_reflect_2",
+      "category": "hint",
+      "text": "if checks a rule once, while a while loop keeps repeating until the condition stops being true!",
+      "fileName": "hint_reflect_2.mp3",
+      "filePath": "/assets/audio/hints/reflect/hint_reflect_2.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_1_narration",
+      "category": "story",
+      "text": "Maya wants to build a fun Number Guessing Game for her friends. She asks her friendly robot, Byte, to help her teach the computer how to play.",
+      "fileName": "story_1_narration.mp3",
+      "filePath": "/assets/audio/story/story_1_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_2_narration",
+      "category": "story",
+      "text": "Byte shares a big secret. Computers are super fast, but they cannot guess on their own. They only follow the exact steps we give them!",
+      "fileName": "story_2_narration.mp3",
+      "filePath": "/assets/audio/story/story_2_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_3_narration",
+      "category": "story",
+      "text": "Maya learns that order matters! Just like putting on socks before shoes, a computer needs Step 1, Step 2, and Step 3 in the right order.",
+      "fileName": "story_3_narration.mp3",
+      "filePath": "/assets/audio/story/story_3_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_4_narration",
+      "category": "story",
+      "text": "Next, Maya practices detective clues! When someone guesses a number, clues like \"Too high!\" or \"Too low!\" cross out wrong numbers fast.",
+      "fileName": "story_4_narration.mp3",
+      "filePath": "/assets/audio/story/story_4_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_5_narration",
+      "category": "story",
+      "text": "In Python, Byte puts the secret number inside a box called a variable. Then Byte uses IF and ELSE to check whether your guess matches!",
+      "fileName": "story_5_narration.mp3",
+      "filePath": "/assets/audio/story/story_5_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_6_narration",
+      "category": "story",
+      "text": "What if your friend misses on the first try? Byte uses a WHILE loop! A loop keeps asking for a new guess until they find the secret number.",
+      "fileName": "story_6_narration.mp3",
+      "filePath": "/assets/audio/story/story_6_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_7_narration",
+      "category": "story",
+      "text": "Now Maya and Byte have all the pieces! Let us step into the Simulation Lab to solve puzzles, test Python code, and build the game!",
+      "fileName": "story_7_narration.mp3",
+      "filePath": "/assets/audio/story/story_7_narration.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_1_dialogue",
+      "category": "story_dialogue",
+      "text": "Hi! I'm Byte! Let's build a guessing game together!",
+      "fileName": "story_1_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_1_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_2_dialogue",
+      "category": "story_dialogue",
+      "text": "Tell me each step clearly, and I will do it every time!",
+      "fileName": "story_2_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_2_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_3_dialogue",
+      "category": "story_dialogue",
+      "text": "Step 1, then Step 2, then Step 3 — no skipping ahead!",
+      "fileName": "story_3_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_3_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_4_dialogue",
+      "category": "story_dialogue",
+      "text": "Too high means try smaller. Too low means try bigger!",
+      "fileName": "story_4_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_4_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_5_dialogue",
+      "category": "story_dialogue",
+      "text": "A variable is like a labeled box that holds a number!",
+      "fileName": "story_5_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_5_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_6_dialogue",
+      "category": "story_dialogue",
+      "text": "Wrong guess? No problem — the loop lets you try again!",
+      "fileName": "story_6_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_6_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "story_7_dialogue",
+      "category": "story_dialogue",
+      "text": "Tap Enter Lab below to start Station 1!",
+      "fileName": "story_7_dialogue.mp3",
+      "filePath": "/assets/audio/story/story_7_dialogue.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_1a",
+      "category": "instruction",
+      "text": "Look at each number pattern train. Tap the missing number tile to snap it into the glowing car!",
+      "fileName": "inst_sim_1a.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_1a.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_1b",
+      "category": "instruction",
+      "text": "Use the clues to cross out wrong numbers on the 1 to 10 board, then tap the ONE mystery number!",
+      "fileName": "inst_sim_1b.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_1b.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_1c",
+      "category": "instruction",
+      "text": "Tap the number cards from SMALLEST to LARGEST to line them up on the pedestals!",
+      "fileName": "inst_sim_1c.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_1c.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_2a",
+      "category": "instruction",
+      "text": "Computers follow steps in exact order! Tap the instruction cards in order (Step 1 to Step 4), then press \"Run Byte!\"",
+      "fileName": "inst_sim_2a.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_2a.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_2b",
+      "category": "instruction",
+      "text": "Pick different numbers for guess and watch Python choose the IF branch or the ELSE branch! Test both branches to complete.",
+      "fileName": "inst_sim_2b.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_2b.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_2c",
+      "category": "instruction",
+      "text": "Byte starts at tile 0 and needs to reach the Treasure at tile 5. Press \"Step Loop\" or \"Auto-Run Loop\" to watch while repeat!",
+      "fileName": "inst_sim_2c.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_2c.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_3a",
+      "category": "instruction",
+      "text": "A variable is like a small box that stores a number! First store 7 in secret_number, then roll random.randint(1, 10) for a surprise!",
+      "fileName": "inst_sim_3a.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_3a.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_3b",
+      "category": "instruction",
+      "text": "Byte hid a secret number from 1 to 10! Enter or tap a guess and watch Python check Too High, Too Low, or Correct!",
+      "fileName": "inst_sim_3b.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_3b.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "inst_sim_3c",
+      "category": "instruction",
+      "text": "Arrange the 4 Python code blocks in the right order to build the complete Number Guessing Game!",
+      "fileName": "inst_sim_3c.mp3",
+      "filePath": "/assets/audio/instructions/inst_sim_3c.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_intro",
+      "category": "game",
+      "text": "I picked a secret number from 1 to 10! Tap a number button to guess!",
+      "fileName": "game_intro.mp3",
+      "filePath": "/assets/audio/game/game_intro.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_new_round",
+      "category": "game",
+      "text": "New secret number picked! Tap a number from 1 to 10!",
+      "fileName": "game_new_round.mp3",
+      "filePath": "/assets/audio/game/game_new_round.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_enter_guess",
+      "category": "game",
+      "text": "Good try! Pick a number from 1 to 10.",
+      "fileName": "game_enter_guess.mp3",
+      "filePath": "/assets/audio/game/game_enter_guess.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_too_high",
+      "category": "game",
+      "text": "Too high! Try a smaller number.",
+      "fileName": "game_too_high.mp3",
+      "filePath": "/assets/audio/game/game_too_high.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_too_low",
+      "category": "game",
+      "text": "Too low! Try a bigger number.",
+      "fileName": "game_too_low.mp3",
+      "filePath": "/assets/audio/game/game_too_low.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_correct",
+      "category": "game",
+      "text": "Amazing! You found the number!",
+      "fileName": "game_correct.mp3",
+      "filePath": "/assets/audio/game/game_correct.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "game_play_again",
+      "category": "game",
+      "text": "Want to play again? Tap Play Again for a new secret number!",
+      "fileName": "game_play_again.mp3",
+      "filePath": "/assets/audio/game/game_play_again.mp3",
+      "status": "ready"
+    }
+  ]
+}
