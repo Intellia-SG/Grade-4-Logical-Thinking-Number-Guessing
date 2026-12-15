@@ -14,6 +14,7 @@
     "audio:feedback": "node scripts/generate_feedback_audio.js",
     "audio:hints": "node scripts/generate_hint_audio.js",
     "audio:story": "node scripts/generate_story_audio.js",
+    "audio:wonder": "node scripts/generate_wonder_audio.js",
     "audio:all": "node scripts/generate_all_audio.js",
     "audio:clean": "node scripts/clean_audio.js"
   },
